@@ -1,4 +1,4 @@
-Have you ever before stumbled entering your residence and also recalled to see that your concrete stoop piece has sunk listed below your residences flooring? Or discovered that when you take your early morning run, you need to prevent the un-level spot of pathway holding up? This occurs to a lot of residence's driveways, pathways, outdoor patios, and also stoops.
+Have you ever before stumbled entering your residence just to look around to see that your concrete stoop piece has sunk below your residences flooring? Or discovered that when you take your early morning run, you need to prevent the un-level spot of pathway holding up? This occurs to a lot of residence's driveways, pathways, outdoor patios, and also stoops.
 
 <img class="alignleft wp-image-379" src="http://akronconcreterepair.com/wp-content/uploads/2016/09/evaluate_resample-300x297.jpg" alt="concrete leveling" width="275" height="273" />
 
