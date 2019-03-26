@@ -1,4 +1,4 @@
-Have you ever before stumbled entering your residence just to look around to see that your concrete stoop piece has sunk below your residences flooring? Or discovered that when you take your early morning run, you need to prevent the un-level spot of pathway holding up? This occurs to a lot of residence's driveways, pathways, outdoor patios, and also stoops.
+Have you ever before stumbled entering your residence only to look around to see that your <a href="http://akronconcreterepair.com/">concrete</a> stoop piece has sunk listed below your residences flooring? Or discovered that when you take your early morning run, you need to prevent the un-level spot of pathway holding up? This occurs to a lot of residence's driveways, pathways, outdoor patios, and also stoops.
 
 <img class="alignleft wp-image-379" src="http://akronconcreterepair.com/wp-content/uploads/2016/09/evaluate_resample-300x297.jpg" alt="concrete leveling" width="275" height="273" />
 
@@ -14,7 +14,7 @@ Much fewer Holes and also smaller sized openings than various other fixing alter
 
 No mismatching concrete floorings.
 
-Light-weight as well as much less than 4lbs per cubic foot contrasted to 120lbs for concrete or mudjacking!
+Light-weight as well as much less than 4lbs per cubic foot contrasted to 120lbs for <a href="http://toledoconcreteleveling.com/">concrete or mudjacking</a>!
 
 Quick remedy time, can be driven on within half an hour or much less after installment!
 
